@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environment
+.venv/
+
+# Environment / secrets
+.env
+
+# Whisper model cache
+*.pt
+
+# Editor
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
